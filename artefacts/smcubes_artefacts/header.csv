@@ -1,0 +1,16 @@
+MAINTENANCE_AGENCY_ID,HEADER_ID,TABLE_ID,DIRECTION,CODE,LABEL,VALID_FROM,VALID_TO
+FREEBIRD,F_25.02.c_X0029,F_25.02.c,X,0029,Collateral obtained by taking possession other than collateral classified as Property Plant and Equipment (PP&E),2026-03-01,9999-12-31
+FREEBIRD,F_25.02.c_X0149,F_25.02.c,X,0149,Of which:  Non-current assets held-for-sale,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.c_X0150,F_25.02.c,X,0150,Value at initial recognition,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.c_X0160,F_25.02.c,X,0160,Carrying amount,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.c_Y0010,F_25.02.c,Y,0010,Residential immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.c_Y0020,F_25.02.c,Y,0020,Of which: under construction / development,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.c_Y0030,F_25.02.c,Y,0030,Commercial immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.c_Y0040,F_25.02.c,Y,0040,Of which: under construction / development,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.c_Y0050,F_25.02.c,Y,0050,Of which: Land related to commercial real estate corporations (excluding agricultural land),2026-03-01,9999-12-31
+FREEBIRD,F_25.02.c_Y0060,F_25.02.c,Y,0060,Of which: Land with planning permission for development,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.c_Y0070,F_25.02.c,Y,0070,Of which: Land without planning permission for development,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.c_Y0080,F_25.02.c,Y,0080,Movable property,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.c_Y0090,F_25.02.c,Y,0090,Equity and debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.c_Y0100,F_25.02.c,Y,0100,Other,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.c_Y0110,F_25.02.c,Y,0110,Total,2026-03-01,9999-12-31
